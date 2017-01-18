@@ -7,10 +7,10 @@ L’installation et la configuration de package/logiciel sont une problématique
 •	Gestion des actions & commandes – lancement du service, installation de modules applicatifs…
 Ces problématiques sont d’autant plus importantes qu’il est nécessaire de les dérouler de nombreuses fois en fonction de différentes cibles : multi instance, environnements dev/recette/prod….
 ### Qu’est que Docker?
-## Docker propose une manière pour construire un container auto suffisant et léger, qui peut être installé sur différentes cibles de manière identique.
-
 Vous pouvez penser Docker comme étant un gestionnaire de conteneurs pour les systèmes d'exploitation basés sur UNIX. Donc, fondamentalement, il vous permet de créer de nombreux environnements isolés sur un seul noyau .
 Docker permet d'embarquer une application dans un container virtuel qui pourra s'exécuter sur n'importe quel serveur. D'abord optimisé pour Linux, il l'est désormais pour Windows Server.
+
+## Docker## propose une manière pour construire un container auto suffisant et léger, qui peut être installé sur différentes cibles de manière identique.
 
 ### histoire du docker : 
 Docker a été développé par Solomon Hykes pour un projet interne de dotCloud, une société proposant une plate-forme en tant que service, avec les contributions d'Andrea Luzzardi et Francois-Xavier Bourlet, également employés de dotCloud. Docker est une évolution basée sur les technologies propriétaires de dotCloud, elles-mêmes construites sur des projets open source.
