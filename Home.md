@@ -6,7 +6,7 @@ L’installation et la configuration de package/logiciel sont une problématique
 •	Gestion des mises à jour
 •	Gestion des actions & commandes – lancement du service, installation de modules applicatifs…
 Ces problématiques sont d’autant plus importantes qu’il est nécessaire de les dérouler de nombreuses fois en fonction de différentes cibles : multi instance, environnements dev/recette/prod….
-
+### Qu’est que Docker?
 ## Docker propose une manière pour construire un container auto suffisant et léger, qui peut être installé sur différentes cibles de manière identique.
 
 Vous pouvez penser Docker comme étant un gestionnaire de conteneurs pour les systèmes d'exploitation basés sur UNIX. Donc, fondamentalement, il vous permet de créer de nombreux environnements isolés sur un seul noyau .
