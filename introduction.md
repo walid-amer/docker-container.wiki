@@ -2,7 +2,7 @@
 L’installation et la configuration de package/logiciel sont une problématique omniprésente dans la gestion du SI.
  Ces processus, bien qu’existants depuis la création de l’informatique, restent une activité complexe :
 
-•	Gestion des dépendances –ex: l’installation de Tomcat nécessite une JVM
+•	Gestion des dépendances –ex: l’installation de Tomcat .
 
 •	Gestion de version –ex: Tomcat 7 nécessite une JVM 7, la machine host peut avoir  3 JVM installées en v6, v7   et v8. Comment s’assurer d’utiliser la bonne ?
 
