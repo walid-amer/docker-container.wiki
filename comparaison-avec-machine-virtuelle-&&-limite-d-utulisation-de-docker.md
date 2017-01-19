@@ -10,7 +10,6 @@ Tandis que les conteneurs peuvent fournir:
 •	Sécurité - si un conteneur à une attaque DDOS, les autres ne seront pas affectés
       Sauvegarde - à l'aide des fichiers file-systems.
 
-https://github.com/walid-amer/docker-container/blob/master/Image-Conteneur.png
 
 
 
