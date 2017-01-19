@@ -1,4 +1,4 @@
-                                              ### Demo :
+                                              ### **Demo **
 *  Install docker on Ubuntu – add group 
 
 *  Macke a docker container ( Ubuntu – update and download tools to this container)
