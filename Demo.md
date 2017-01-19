@@ -1,12 +1,23 @@
                                                         Demo :
 	Install docker on Ubuntu – add group 
+
 	 Macke a docker container ( Ubuntu – update and download tools to this container)
+
 	Build a docker image automaicaly using a docker file:
 (     docker file and apache configuration file and simple web site index.php (hello word)      )
+
 	Push an image to Docker Hub (docker push user/imagename)
+
 	get the internal ip address of a container 
+
 	specify what auto command that must run when we run our container :cmd   && entrypoint
+
 	mix cmd with entrypoint togather
+
 	share data between containers : data volume
-	create  a container that run  a simple web server and  access it by a web browser using the ip adress of the machine that the container is running on and then using this port number associated to the container
+
+	create  a container that run  a simple web server and  access it by a web browser using the ip adress of the 
+machine that the container is running on and then using this port number associated to the container
+
 	build a container contain redis database (like mysql) and connect  to it  from two other containers 
+
