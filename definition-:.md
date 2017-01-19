@@ -2,7 +2,10 @@
 Vous pouvez penser Docker comme étant un gestionnaire de conteneurs pour les systèmes d'exploitation basés sur UNIX. Donc, fondamentalement, il vous permet de créer de nombreux environnements isolés sur un seul noyau .
 Docker permet d'embarquer une application dans un container virtuel qui pourra s'exécuter sur n'importe quel serveur. D'abord optimisé pour Linux, il l'est désormais pour Windows Server.
 
- Docker propose une manière pour construire un container auto suffisant et léger, qui peut être installé sur différentes cibles de manière identique. deux notion de base pour docker : image et contener:
+ Docker propose une manière pour construire un container auto suffisant et léger, qui peut être installé sur différentes cibles de manière identique. 
+
+deux notion de base pour docker : image et contener:
+
 image : c est le base d ou on construire notre conteneur (comme classe en java)
 
 Un conteneur est une enveloppe virtuelle qui permet de packager une application avec tous les éléments dont elle a besoin pour fonctionner : fichiers source, runtime, librairies, outils et fichiers. Ils sont packagés en un ensemble cohérent et prêt à être déployé sur un serveur et son OS.
