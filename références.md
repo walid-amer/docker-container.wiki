@@ -12,4 +12,8 @@
 -https://www.youtube.com/watch?v=XgKOC6X8W28
 - https://www.youtube.com/watch?v=pGYAg7TMmp0
 - https://www.youtube.com/watch?v=Ch1k8-vMG_E
-
+-http://docs.docker.com.s3-website-us-east-1.amazonaws.com/
+-https://aws.amazon.com/docker/
+-https://www.terraform.io/docs/providers/docker/
+-https://crate.io/docs/install/containers/docker/
+https://www.datadoghq.com/docker-adoption/
