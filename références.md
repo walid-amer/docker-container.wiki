@@ -1,0 +1,15 @@
+ - https://www.docker.com/
+- https://fr.wikipedia.org/wiki/Docker_(logiciel)
+- http://www.journaldunet.com/solutions/cloud-computing/1146290-cloud-pourquoi-docker-peut-tout-changer/
+- https://www.youtube.com/user/dockerrun
+- https://openclassrooms.com/forum/sujet/docker-a-quoi-ca-sert
+- http://putaindecode.io/fr/articles/docker/
+- https://www.supinfo.com/articles/single/2908-docker-mais-c-est-quoi-docker
+- https://www.wanadev.fr/23-tuto-docker-comprendre-docker-partie1/
+-https://www.thecodingmachine.com/livre-blanc/docker/
+- http://www.disko.fr/reflexions/technique/introduction-docker/
+- http://blog.palo-it.com/2014/05/20/docker/
+-https://www.youtube.com/watch?v=XgKOC6X8W28
+- https://www.youtube.com/watch?v=pGYAg7TMmp0
+- https://www.youtube.com/watch?v=Ch1k8-vMG_E
+
