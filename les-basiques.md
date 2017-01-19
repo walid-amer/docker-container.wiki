@@ -5,4 +5,4 @@ Recherche en ligne de commande:
 ![](https://github.com/walid-amer/docker-container/blob/master/1.jpg)
 
 ou en ligne sur https://index.docker.io  .
-Récupération pour utilisation :
+Récupération pour utilisation ![](https://github.com/walid-amer/docker-container/blob/master/2.jpg)
