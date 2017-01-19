@@ -8,9 +8,7 @@
 
 * [push](https://github.com/walid-amer/docker-container/tree/master/push)  an image to Docker Hub (docker push user/imagename)
 
-* specify what auto command that must run when we run our container :cmd   && entrypoint
-
-* mix cmd with entrypoint togather
+* [cmd entrypoint:](https://github.com/walid-amer/docker-container/blob/master/cmd%20%26%20entrypoint)specify what auto command that must run when we run our container :cmd   && entrypoint
 
 * share data between containers : data volume
 
