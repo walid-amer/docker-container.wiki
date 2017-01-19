@@ -1,5 +1,5 @@
                                                Demo 
-*  [instal](https://github.com/walid-amer/docker-container/tree/master)Install docker on Ubuntu – add group 
+*  [install](https://github.com/walid-amer/docker-container/tree/master) docker on Ubuntu – add group 
 
 *  Macke a docker container ( Ubuntu – update and download tools to this container)
 
