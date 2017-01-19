@@ -11,7 +11,7 @@ Tandis que les conteneurs peuvent fournir:
       Sauvegarde - à l'aide des fichiers file-systems.
 
 
-
+https://github.com/walid-amer/docker-container/blob/master/Image-Conteneur.png
 
 
 
