@@ -15,5 +15,5 @@
 - http://docs.docker.com.s3-website-us-east-1.amazonaws.com/
 - https://aws.amazon.com/docker/
 - https://www.terraform.io/docs/providers/docker/
--https://crate.io/docs/install/containers/docker/
-https://www.datadoghq.com/docker-adoption/
+- https://crate.io/docs/install/containers/docker/
+- https://www.datadoghq.com/docker-adoption/
