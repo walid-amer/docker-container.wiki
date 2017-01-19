@@ -4,7 +4,7 @@ Docker permet d'embarquer une application dans un container virtuel qui pourra s
 
  Docker propose une manière pour construire un container auto suffisant et léger, qui peut être installé sur différentes cibles de manière identique. 
 
-deux notion de base pour docker : image et contener:
+deux notion de base pour docker : image et conteneur:
 
 image : c est le base d ou on construire notre conteneur (comme classe en java)
 
