@@ -19,5 +19,7 @@ Vérification que l’image est bien disponible.
 ![](https://github.com/walid-amer/docker-container/blob/master/3.jpg)
 
 L’exécution
+
 docker run -p :8080 bbytes/tomcat7 -rm
+
 ![](https://github.com/walid-amer/docker-container/blob/master/4.jpg)
