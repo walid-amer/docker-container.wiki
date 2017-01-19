@@ -2,4 +2,4 @@
 * [introduction](https://github.com/walid-amer/docker-container/wiki/introduction)
 * [definition](https://github.com/walid-amer/docker-container/wiki/definition-:)
 * [pour quoi docker ?](https://github.com/walid-amer/docker-container/wiki/pour-quoi-docker%3F)
-* [docker et virtualisation  // limite de docker](https://github.com/walid-amer/docker-container/wiki/comparaison-avec-machine-virtuelle-&&-limite-d-utulisation-de-docker)
+* [docker et virtualisation  & limite de docker](https://github.com/walid-amer/docker-container/wiki/comparaison-avec-machine-virtuelle-&&-limite-d-utulisation-de-docker)
