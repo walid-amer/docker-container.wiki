@@ -1,4 +1,3 @@
-Pour comparer avec la virtualisation classique,
  les hyperviseurs doivent créer une copie complète du système d’exploitation qui fonctionne sur un espace matériel virtuel. L’hyperviseur est donc responsable de tous les échanges de données. Exécuter plusieurs machines virtuelles sur un même serveur demande de grosses performances et un nombre suffisant de ressources pour assumer plusieurs machines virtuelles.
 
 Tandis que les conteneurs peuvent fournir:
