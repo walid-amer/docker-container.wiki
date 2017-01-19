@@ -8,8 +8,6 @@
 
 * [push](https://github.com/walid-amer/docker-container/tree/master/push)  an image to Docker Hub (docker push user/imagename)
 
-* get the internal ip address of a container 
-
 * specify what auto command that must run when we run our container :cmd   && entrypoint
 
 * mix cmd with entrypoint togather
