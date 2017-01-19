@@ -6,7 +6,7 @@
 * [build](https://github.com/walid-amer/docker-container/blob/master/from-file) a docker image automaicaly using a docker file:
   (     docker file and apache configuration file and simple web site index.php (hello word)      )
 
-* Push an image to Docker Hub (docker push user/imagename)
+*[push](https://github.com/walid-amer/docker-container/tree/master)  an image to Docker Hub (docker push user/imagename)
 
 * get the internal ip address of a container 
 
