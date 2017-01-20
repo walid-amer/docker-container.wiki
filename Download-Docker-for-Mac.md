@@ -18,7 +18,7 @@ Docker for Mac will launch only if all of these requirements are met.
 
 Step 1. Install and Run Docker for Mac
 
-- Double-click Docker.dmg to open the installer, then drag Moby the whale to the Applications folder.
+- Double-click [https://docs.docker.com/docker-for-mac/#download-docker-for-mac](docker.dmg)to open the installer, then drag Moby the whale to the Applications folder.
 
 ![](https://github.com/walid-amer/docker-container/blob/master/docker-app-drag-mac.png)
 
