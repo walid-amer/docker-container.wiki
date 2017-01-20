@@ -14,7 +14,7 @@ docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]]
 
 code:
 
-- docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
+docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
 
 - docker image : (Manage images)
 
