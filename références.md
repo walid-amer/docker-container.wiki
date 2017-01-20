@@ -18,3 +18,4 @@
 - https://www.terraform.io/docs/providers/docker/
 - https://crate.io/docs/install/containers/docker/
 - https://www.datadoghq.com/docker-adoption/
+- http://le-libriste.fr/2015/01/prise-en-main-de-docker-partie-2-les-dockerfiles/
