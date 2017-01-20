@@ -20,3 +20,5 @@
 - https://www.datadoghq.com/docker-adoption/
 - http://le-libriste.fr/2015/01/prise-en-main-de-docker-partie-2-les-dockerfiles/
 - http://www.objectif-libre.com/fr/blog/2015/11/05/docker-le-point-de-vue-des-developpeurs/
+- https://www.ctl.io/developers/blog/post/gracefully-stopping-docker-containers/
+- http://superuser.com/questions/756999/whats-the-difference-between-docker-stop-and-docker-kill
