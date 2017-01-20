@@ -5,7 +5,7 @@
 * [docker et virtualisation ](https://github.com/walid-amer/docker-container/wiki/comparaison-avec-machine-virtuelle)
 * [installation sous : windwos ](https://github.com/walid-amer/docker-container/wiki/docker-in-windows)
 * [installation sous : ubuntu](https://github.com/walid-amer/docker-container/wiki/%5Binstallation-sous-:-ubuntu%5D)
-* [installation sous : mack](https://github.com/walid-amer/docker-container/wiki/Download-Docker-for-Mac)
+* [installation sous : mac](https://github.com/walid-amer/docker-container/wiki/Download-Docker-for-Mac)
 * [command docker](https://github.com/walid-amer/docker-container/wiki/les-basiques)
 * [Demo](https://github.com/walid-amer/docker-container/wiki/Demo)
 * [Référence](https://github.com/walid-amer/docker-container/wiki/r%C3%A9f%C3%A9rences)
