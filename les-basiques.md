@@ -1,60 +1,92 @@
 - docker build (Build an image from a Dockerfile): 
 
+code:
+
 docker build [OPTIONS] PATH | URL | -
 
-docker commit (Create a new image from a container’s changes) :
+- docker commit (Create a new image from a container’s changes) :
+
+code : 
 
 docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]] 
 
-docker create (Create a new container) :  
+- docker create (Create a new container) :  
 
-docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
+code:
 
-docker image : (Manage images)
+- docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
+
+- docker image : (Manage images)
+
+code : 
 
 docker image COMMAND 
+
 docker images 
+
 - docker inspect (Return low-level information on Docker objects)
+
+code : 
 
 docker inspect [OPTIONS] NAME|ID [NAME|ID...]
 
 - docker kill (Kill one or more running containers)
 
+code: 
+
 docker kill [OPTIONS] CONTAINER [CONTAINER...]
 
 - docker network (Manage networks) : 
+
+code : 
 
 docker network COMMAND
 
 -docker port (List port mappings or a specific mapping for the container) 
 
+code : 
+
 docker port CONTAINER [PRIVATE_PORT[/PROTO]]
 
 - docker pull (Pull an image or a repository from a registry)
+
+code: 
 
 docker pull [OPTIONS] NAME[:TAG|@DIGEST]
 
 - docker push (Push an image or a repository to a registry)
 
+code:
+
 docker push [OPTIONS] NAME[:TAG]
 
 - docker restart (Restart one or more containers)
+
+code: 
 
 docker restart [OPTIONS] CONTAINER [CONTAINER...]
 
 - docker rm (Remove one or more containers)
 
+code:
+
 docker rm [OPTIONS] CONTAINER [CONTAINER...]
 
 - docker rmi (Remove one or more images)
+
+code: 
 
 docker rmi [OPTIONS] IMAGE [IMAGE...]
 
 - docker search (Search the Docker Hub for images)
 
+code: 
+
 docker search [OPTIONS] TERM
 
 -docker volume (Manage volumes)
+
+code:
 
 docker volume COMMAND COMMAND
 
