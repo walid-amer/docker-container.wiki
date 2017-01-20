@@ -90,7 +90,7 @@ code:
 
 docker volume COMMAND COMMAND
 
-command exemples : 
+* command exemples : 
 
 a) La récupération :
 
