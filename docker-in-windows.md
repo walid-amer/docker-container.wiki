@@ -26,4 +26,13 @@ What to know before you install :
     Click Finish on the setup complete dialog to launch Docker.
 ![finish](https://github.com/walid-amer/docker-container/blob/master/installer-finishes-docker-windows.png)
 
+- Step 2. Start Docker for Windows
+
+When the installation finishes, Docker starts automatically.
+
+The whale in the status bar indicates that Docker is running, and accessible from a terminal.
+
+If you just installed the app, you also get a popup success message with suggested next steps, and a link to this documentation.
+
+
 
