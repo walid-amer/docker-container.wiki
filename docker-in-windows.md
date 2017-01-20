@@ -24,5 +24,6 @@ What to know before you install :
     You will be asked to authorize Docker.app with your system password during the install process. Privileged access is needed to install networking components, links to the Docker apps, and manage the Hyper-V VMs.
 
     Click Finish on the setup complete dialog to launch Docker.
+(https://github.com/walid-amer/docker-container/blob/master/installer-finishes-docker-windows.png)
 
 
