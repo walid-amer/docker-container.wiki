@@ -36,5 +36,7 @@ If you just installed the app, you also get a popup success message with suggest
 
 ![](https://github.com/walid-amer/docker-container/blob/master/win-install-success-popup.png)
 
+When initialization is complete, select About Docker from the notification area icon to verify that you have the latest version.
 
+Congratulations! You are up and running with Docker for Windows.
 
