@@ -42,7 +42,7 @@ code :
 
 docker network COMMAND
 
--docker port (List port mappings or a specific mapping for the container) 
+- docker port (List port mappings or a specific mapping for the container) 
 
 code : 
 
@@ -84,7 +84,7 @@ code:
 
 docker search [OPTIONS] TERM
 
--docker volume (Manage volumes)
+- docker volume (Manage volumes)
 
 code:
 
