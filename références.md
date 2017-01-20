@@ -19,3 +19,4 @@
 - https://crate.io/docs/install/containers/docker/
 - https://www.datadoghq.com/docker-adoption/
 - http://le-libriste.fr/2015/01/prise-en-main-de-docker-partie-2-les-dockerfiles/
+- http://www.objectif-libre.com/fr/blog/2015/11/05/docker-le-point-de-vue-des-developpeurs/
