@@ -33,6 +33,7 @@ When the installation finishes, Docker starts automatically.
 The whale in the status bar indicates that Docker is running, and accessible from a terminal.
 
 If you just installed the app, you also get a popup success message with suggested next steps, and a link to this documentation.
+
 ![](https://github.com/walid-amer/docker-container/blob/master/win-install-success-popup.png)
 
 
