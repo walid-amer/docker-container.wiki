@@ -26,5 +26,6 @@ You will be asked to authorize Docker.app with your system password during the i
 
 Double-click Docker.app to start Docker.
 
-https://github.com/walid-amer/docker-container/blob/master/docker-app-in-apps-mac1.png
+![](https://github.com/walid-amer/docker-container/blob/master/docker-app-in-apps-mac1.png)
 
+The whale in the top status bar indicates that Docker is running, and accessible from a terminal.
