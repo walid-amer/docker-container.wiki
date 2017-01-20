@@ -16,3 +16,7 @@ Docker for Mac will launch only if all of these requirements are met.
 
 - Note: If your system does not satisfy these requirements, you can install Docker Toolbox, which uses Oracle Virtual Box instead of HyperKit.
 
+Step 1. Install and Run Docker for Mac
+
+- Double-click Docker.dmg to open the installer, then drag Moby the whale to the Applications folder.
+
