@@ -21,3 +21,9 @@ Step 1. Install and Run Docker for Mac
 - Double-click Docker.dmg to open the installer, then drag Moby the whale to the Applications folder.
 
 ![](https://github.com/walid-amer/docker-container/blob/master/docker-app-drag-mac.png)
+
+You will be asked to authorize Docker.app with your system password during the install process. Privileged access is needed to install networking components and links to the Docker apps.
+
+Double-click Docker.app to start Docker.
+
+
