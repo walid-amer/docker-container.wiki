@@ -1,6 +1,28 @@
-software kitmatic tu peux  l 'installer et docker sera sous windows
 
-Today is an exciting day for those who love Windows and want to be part of the Docker community! The Kitematic for Windows alpha program is now available –
-Kitematic for Windows provides the same great user experience and capabilities as Kitematic for Mac but with support for the Windows features you love, like PowerShell. Seamlessly install Docker on your PC in minutes, pull images from Docker Hub and run containers on your PC.
+Docker for Windows requires 64bit Windows 10 Pro, Enterprise and Education (1511 November update, Build 10586 or later) and Microsoft Hyper-V. 
 
-[link](https://kitematic.com/)  download :
+What to know before you install : 
+- Docker for Windows requires Microsoft Hyper-V to run. After Hyper-V is enabled, VirtualBox will no longer work, but  any VirtualBox VM images will remain. 
+
+- The current version of Docker for Windows runs on 64bit Windows 10 Pro, Enterprise and Education (1511 November update, Build 10586 or later). In the future we will support more versions of Windows 10
+
+- Containers and images created with Docker for Windows are shared between all user accounts on machines where it is installed. This is because all Windows accounts will use the same VM to build and run containers. In the future, Docker for Windows will better isolate user content.
+
+- The Hyper-V package must be enabled for Docker for Windows to work. The Docker for Windows installer will enable it for you, if needed. (This requires a reboot). If your system does not satisfy these requirements, you can install Docker Toolbox, which uses Oracle Virtual Box instead of Hyper-V.
+
+- Nested virtualization scenarios, such as running Docker for Windows on a VMWare or Parallels instance, might work, but come with no guarantees (i.e., not officially supported).
+
+ - What the Docker for Windows install includes: The installation provides Docker Engine, Docker CLI client, Docker Compose, and Docker Machine.
+
+- Step 1. Install Docker for Windows : 
+
+    Double-click  to run the installer.
+    If you haven’t already downloaded the installer [(InstallDocker.msi)](download.docker.com), you can get it here. It typically downloads to your Downloads folder.
+
+    Follow the install wizard to accept the license, authorize the installer, and proceed with the install.
+
+    You will be asked to authorize Docker.app with your system password during the install process. Privileged access is needed to install networking components, links to the Docker apps, and manage the Hyper-V VMs.
+
+    Click Finish on the setup complete dialog to launch Docker.
+
+
