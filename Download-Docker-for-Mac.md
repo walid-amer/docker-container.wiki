@@ -26,4 +26,5 @@ You will be asked to authorize Docker.app with your system password during the i
 
 Double-click Docker.app to start Docker.
 
+https://github.com/walid-amer/docker-container/blob/master/docker-app-in-apps-mac1.png
 
