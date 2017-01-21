@@ -1,4 +1,4 @@
-### docker containeur : project cnam liban ; 2017 ;
+### docker containers: project cnam liban ; 2017 ;
 
 ### walid amer && moustafa fadel.  
  
