@@ -15,6 +15,7 @@
 - https://www.youtube.com/watch?v=Ch1k8-vMG_E 
 - http://docs.docker.com.s3-website-us-east-1.amazonaws.com/
 - https://aws.amazon.com/docker/
+- https://medium.com/iron-io-blog/why-and-how-to-use-docker-for-development-a156c1de3b24#.5ntqd869e
 - https://www.terraform.io/docs/providers/docker/
 - https://crate.io/docs/install/containers/docker/
 - https://www.datadoghq.com/docker-adoption/
