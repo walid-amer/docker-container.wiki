@@ -48,6 +48,10 @@ code :
 
 docker port CONTAINER [PRIVATE_PORT[/PROTO]]
 
+- Pour copier un fichier d'un conteneur vers l'hôte, vous pouvez utiliser la commande :
+
+ docker cp <containerId>:/file/path/within/container /host/path/target
+
 - docker pull (Pull an image or a repository from a registry)
 
 code: 
