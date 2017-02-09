@@ -1,4 +1,6 @@
-Docker peut construire des images automatiquement en lisant les instructions d'un Dockerfile. Un Dockerfile est un document texte qui contient toutes les commandes qu'un utilisateur peut appeler sur la ligne de commande pour assembler une image.
+Docker peut construire des images automatiquement en lisant les instructions d'un Dockerfile. 
+
+Un Dockerfile est un document texte qui contient toutes les commandes qu'un utilisateur peut appeler sur la ligne de commande pour assembler une image.
 
 Cette page décrit les commandes que vous pouvez utiliser dans un Dockerfile. 
 
