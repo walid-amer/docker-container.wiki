@@ -18,7 +18,7 @@ les commandes que vous pouvez utiliser dans un Dockerfile:
 
 - L'instruction **EXPOSE** informe Docker que le conteneur écoute sur les ports réseau spécifiés au moment de l'exécution
 
-- L'instruction ENV définit la variable d'environnement <clé> sur la valeur <valeur>. Cette valeur sera dans l'environnement de toutes les commandes "descendant" Dockerfile et peut être remplacé en ligne dans beaucoup aussi bien.
+- L'instruction **ENV** définit la variable d'environnement <clé> sur la valeur <valeur>. Cette valeur sera dans l'environnement de toutes les commandes "descendant" Dockerfile et peut être remplacé en ligne dans beaucoup aussi bien.
 
 L'instruction ENV comporte deux formulaires. La première forme, ENV <key> <value>, définira une variable unique à une valeur. La chaîne entière après le premier espace sera traitée comme <valeur> - y compris les caractères tels que les espaces et les guillemets.
 
