@@ -24,6 +24,6 @@ L'instruction ENV comporte deux formulaires. La première forme, ENV <key> <valu
 
 La seconde forme, ENV <key> = <value> ..., permet de définir plusieurs variables à la fois. Notez que la deuxième forme utilise le signe égal (=) dans la syntaxe, tandis que la première forme ne le fait pas. Comme l'analyse de ligne de commande, les guillemets et les barres obliques .
 
--L'instruction **VOLUME** crée un point de montage avec le nom spécifié et le marque en tenant des volumes montés extérieurement à partir d'un hôte natif ou d'autres conteneurs.
+- L'instruction **VOLUME** crée un point de montage avec le nom spécifié et le marque en tenant des volumes montés extérieurement à partir d'un hôte natif ou d'autres conteneurs.
 
 ...
