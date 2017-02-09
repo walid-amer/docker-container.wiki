@@ -27,3 +27,4 @@ La seconde forme, ENV <key> = <value> ..., permet de définir plusieurs variable
 - L'instruction **VOLUME** crée un point de montage avec le nom spécifié et le marque en tenant des volumes montés extérieurement à partir d'un hôte natif ou d'autres conteneurs.
 
 ...
+dockerfile [exemple](https://github.com/walid-amer/docker-container/blob/master/from-file):
